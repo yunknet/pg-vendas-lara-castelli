@@ -102,3 +102,11 @@ Auditoria da correção: 14 larguras (320 a 2560px), em quatro estados (landing 
 - Mensagem de destaque: "Oferta por tempo limitado!" em badge com ponto pulsante animado, acompanhado do texto de apoio e display digital tabular (minutos : segundos).
 - Persistência e restauração em `sessionStorage` para garantir contagem estável mesmo com recarga da página, e limpeza automática caso a usuária clique em reiniciar o quiz.
 - Build de assets com fingerprinting e testes de integridade 100% aprovados.
+
+## Atualização das Perguntas do Quiz — Humanização e Conexão Emocional — 31/10/2026
+- Remoção das duas perguntas clínicas sobre medicamentos/canetas ("Você usa ou já usou alguma caneta emagrecedora?" e "Qual caneta você usa ou já usou?").
+- Inclusão de duas perguntas humanizadas com foco em sentimentos, conexão íntima e relação com o corpo e o espelho:
+  - Pergunta 1: "Depois de emagrecer, como você se sente em relação ao seu corpo hoje?" (mantida a foto comparativa `assets/quiz-comparacao.jpg`).
+  - Pergunta 2: "O que você mais quer sentir ao se olhar no espelho todos os dias?".
+- Atualização da chave de sessão para `lara-quiz-v4` em `dist/quiz.js`.
+- Pipeline de build (`scripts/build-assets.cjs`) e testes automatizados (`tests/assets.test.cjs` e as 4.096 combinações de `tests/quiz.test.cjs`) 100% aprovados.

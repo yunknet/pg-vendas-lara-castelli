@@ -3,7 +3,7 @@
 const questions=[
   {
     "kicker": "",
-    "title": "Você usa ou já usou alguma caneta emagrecedora?",
+    "title": "Depois de emagrecer, como você se sente em relação ao seu corpo hoje?",
     "note": "",
     "picture": {
       "src": "assets/quiz-comparacao.jpg",
@@ -13,60 +13,50 @@ const questions=[
     },
     "options": [
       {
-        "icon": "💉",
-        "label": "Uso atualmente",
+        "icon": "🪞",
+        "label": "Feliz por ter emagrecido, mas a flacidez me incomoda",
         "scores": {}
       },
       {
-        "icon": "⏱️",
-        "label": "Já usei",
+        "icon": "✨",
+        "label": "Perdi peso, mas sinto o corpo sem firmeza e sem tônus",
         "scores": {}
       },
       {
-        "icon": "🏃‍♀️",
-        "label": "Emagreci sem usar canetas",
+        "icon": "👗",
+        "label": "Ainda acho difícil me olhar e me sentir segura nas roupas",
         "scores": {}
       },
       {
-        "icon": "🔍",
-        "label": "Ainda estou conhecendo essa fase",
+        "icon": "🤍",
+        "label": "Orgulhosa da conquista, mas pronta para buscar definição",
         "scores": {}
       }
     ]
   },
   {
     "kicker": "",
-    "title": "Qual caneta você usa ou já usou?",
+    "title": "O que você mais quer sentir ao se olhar no espelho todos os dias?",
     "note": "",
     "options": [
       {
-        "icon": "💉",
-        "label": "Mounjaro (tirzepatida)",
+        "icon": "👗",
+        "label": "A segurança de usar qualquer roupa sem me preocupar com sobras",
         "scores": {}
       },
       {
-        "icon": "💉",
-        "label": "Ozempic (semaglutida)",
+        "icon": "💪",
+        "label": "Ver meu corpo mais firme, desenhado e com tônus muscular",
         "scores": {}
       },
       {
-        "icon": "💉",
-        "label": "Wegovy (semaglutida)",
+        "icon": "⚡",
+        "label": "Sentir mais disposição, energia e leveza no meu dia a dia",
         "scores": {}
       },
       {
-        "icon": "💉",
-        "label": "Saxenda (liraglutida)",
-        "scores": {}
-      },
-      {
-        "icon": "🔄",
-        "label": "Outra / usei mais de uma",
-        "scores": {}
-      },
-      {
-        "icon": "✨",
-        "label": "Nunca usei",
+        "icon": "💖",
+        "label": "Recuperar minha autoestima e me sentir linda no meu corpo",
         "scores": {}
       }
     ]

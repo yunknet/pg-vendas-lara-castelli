@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   const { questions, validAnswers, calculateProfile } = window.LaraQuiz;
-  const key = 'lara-quiz-v3';
+  const key = 'lara-quiz-v4';
   let state = { step: 0, answers: Array(questions.length).fill(null), completed: false };
   let advancing = false;
   let timer;
