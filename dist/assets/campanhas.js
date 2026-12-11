@@ -2,7 +2,7 @@
   const ofertas = {
     anual: ['Plano anual', 27.90],
     receitas: ['Plano anual + 100 receitas', 37.80],
-    parcelado: ['Plano anual parcelado', 35.64]
+    parcelado: ['Plano anual parcelado', 31.35]
   };
   const origem = new URLSearchParams(window.location.search);
   for (const botao of document.querySelectorAll('a[data-oferta]')) {
