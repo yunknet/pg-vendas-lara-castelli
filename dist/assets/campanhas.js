@@ -13,7 +13,7 @@
     botao.href = destino.href;
     botao.addEventListener('click', () => {
       const [nome, valor] = ofertas[botao.dataset.oferta];
-      window.fbq?.('track', 'InitiateCheckout', { content_name: nome, value: valor, currency: 'BRL' });
+      window.fbq?.('trackCustom', 'ClickCheckout', { content_name: nome, value: valor, currency: 'BRL' });
     });
   }
 })();
