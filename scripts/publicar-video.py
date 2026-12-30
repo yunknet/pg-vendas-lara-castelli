@@ -3,7 +3,7 @@ import os,hashlib,urllib.request,shutil,tempfile,datetime
 root=Path('/var/www/pg-vendas-lara-castelli/dist')
 base='https://raw.githubusercontent.com/yunknet/pg-vendas-lara-castelli/98a32d96ef497f5591847db5d596a161dc116086/dist/'
 site='https://laracastelli.mivaia.com/'
-checks={'assets/lara-massa-magra.mp4':'e9b77cf9c370b29af4cbff20f1ca154440eb2e4fe408771a9455d60e5136a5c6','assets/lara-massa-magra.jpg':'a1c7906eb7fa1b365a174fc9b14a42c2103b5962c3c559f233b1b98192970608','index.html':'034117db93d2ec8ee6af2bdea1f9c56e3a84f2634841dccd72e7728f73d7f670'}
+checks={'assets/lara-massa-magra.mp4':'e9b77cf9c370b29af4cbff20f1ca154440eb2e4fe408771a9455d60e5136a5c6','assets/lara-massa-magra.jpg':'a1c7906eb7fa1b365a174fc9b14a42c2103b5962c3c559f233b1b98192970608','index.html':'822b0d6d0d6389b38b7b97235ebc32741f86ba0171fc27fded739fb2f654c8f1'}
 def sha(data):return hashlib.sha256(data).hexdigest()
 def fetch(url):return urllib.request.urlopen(url,timeout=120).read()
 def check():
