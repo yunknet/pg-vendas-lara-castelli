@@ -73,6 +73,35 @@ a{color:#633A5C}a:hover{color:#4A2B45}
 
 <section style="background: #633A5C; padding: 34px 20px;">
 <h2 style="margin: 0 auto; max-width: 1080px; text-align: center; font-family: Poppins, system-ui, sans-serif; font-weight: 700; font-size: clamp(26px, 3.1vw, 40px); line-height: 1.25; color: #FFFFFF;">Cerca de 1 em cada 4 quilos perdidos com as canetas não é gordura. É massa magra, que inclui músculo!<sup style="font-size: 0.5em;">1</sup></h2>
+<div style="margin:24px auto 0;width:100%;max-width:min(390px,46svh);">
+  <video id="lara-massa" src="assets/lara-massa-magra.mp4" poster="assets/lara-massa-magra.jpg" autoplay playsinline controls preload="metadata" aria-label="Vídeo sobre a perda de massa magra" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:#241421;border-radius:18px;box-shadow:0 10px 28px #250b233d"></video>
+  <button id="lara-ouvir" type="button" style="display:block;margin:14px auto 0;min-height:46px;padding:10px 24px;border:0;border-radius:30px;background:white;color:#633a5c;font:600 16px Poppins,system-ui,sans-serif;cursor:pointer">▶ Reproduzir com som</button>
+</div>
+<script>
+(() => {
+  const video = document.getElementById('lara-massa');
+  const ouvir = document.getElementById('lara-ouvir');
+  const showPlay = () => { ouvir.style.display = 'block'; };
+  const playWithSound = () => {
+    video.muted = false;
+    video.play().catch(showPlay);
+  };
+  video.addEventListener('playing', () => { ouvir.style.display = 'none'; });
+  video.addEventListener('pause', showPlay);
+  video.addEventListener('volumechange', () => {
+    if (video.muted) showPlay();
+    else if (!video.paused) ouvir.style.display = 'none';
+  });
+  ouvir.addEventListener('click', playWithSound);
+  playWithSound();
+  document.addEventListener('play', event => {
+    if (event.target.tagName !== 'VIDEO') return;
+    document.querySelectorAll('video').forEach(other => {
+      if (other !== event.target && !other.paused) other.pause();
+    });
+  }, true);
+})();
+</script>
 </section>
 
 <section style="padding: 48px 20px 52px;">
